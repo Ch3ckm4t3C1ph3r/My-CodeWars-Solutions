@@ -14,7 +14,9 @@ main |
 
 Which in each brach you find directories with the name of the challenge and a file named main. Like this:
 
+          ```
           <Challenge_Name>/main.<PL_abbreviation>
+          ```
 
 Where <PL_abbreviation> (PL means Programming_Language) is the file extension of the following programming langauges that I chose to write for the katas.
 
