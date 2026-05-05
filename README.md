@@ -16,6 +16,7 @@ Which in each brach you find direcotries with the name of the challenge and a fi
 Where <PL_abbreviation> (PL means Programming_Language) is the file extension of the following programming langauges that I chose to write for the katas.
 
   Programming Languages Selected
+
       Compiled Languages       Interpreted Languages
         * C                       * Python
         * C# (Both)               * Ruby
