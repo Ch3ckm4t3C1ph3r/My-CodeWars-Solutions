@@ -16,7 +16,7 @@ Which in each brach you find directories with the name of the challenge and a fi
 ```
 <Challenge_Name>/main.<PL_abbreviation>
 ```
-Where <PL_abbreviation> (PL means Programming_Language) is the file extension of the following programming langauges that I chose to write for the katas.
+Where <code><PL_abbreviation></code> (PL means Programming_Language) is the file extension of the following programming langauges that I chose to write for the katas.
 
 ## Programming Languages Selected
 
