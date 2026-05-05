@@ -29,4 +29,4 @@ Where <PL_abbreviation> (PL means Programming_Language) is the file extension of
 |  RISC-V            |          Ruby         |
 |  Solidity          |          Java         |
 |                    |       PowerShell      |
-|                    |       Shell(BASH)     |
+|                    |      Shell (BASH)     |
