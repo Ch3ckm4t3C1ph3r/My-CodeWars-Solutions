@@ -21,16 +21,12 @@ Where <PL_abbreviation> (PL means Programming_Language) is the file extension of
 ## Programming Languages Selected
 
 | Compiled Languages | Interpreted Languages |
-|-------:|-----------|
-|  C     | JavaScript|
-|  C#    |   Python  |
-|  Rust  |     SQL   |
-      Compiled Languages       Interpreted Languages
-        * C                       * Python
-        * C# (Both)               * Ruby
-        * Rust                    * PHP
-        * NASM                    * JavaScript
-        * RISC-V                  * Java
-        * Solidity                * PowerShell
-                                  * Shell (by BASH program)
-                                  * SQL
+|-------------------:|-----------------------|
+|  C                 |       JavaScript      |
+|  C#                |         Python        |
+|  Rust              |           SQL         |
+|  NASM              |           PHP         |
+|  RISC-V            |          Ruby         |
+|  Solidity          |          Java         |
+|                    |       PowerShell      |
+|                    |       Shell(BASH)     |
