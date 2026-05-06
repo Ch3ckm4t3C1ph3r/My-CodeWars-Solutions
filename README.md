@@ -21,7 +21,7 @@ Where <code><PL_abbreviation></code> (PL means Programming_Language) is the file
 ## Programming Languages Selected
 
 | Compiled Languages | Interpreted Languages |
-|-------------------:|-----------------------|
+|:------------------:|:---------------------:|
 |  C                 |       JavaScript      |
 |  C#                |         Python        |
 |  Rust              |           SQL         |
