@@ -5,7 +5,7 @@ In this repository you will find 3 sub-branches below the main default branch fo
 ```
 main---+
 ```
-<details>
+<details open>
 
 <summary>Sub-Brachs</summary>
 
