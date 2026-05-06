@@ -7,6 +7,8 @@ main---+
 ```
 <details>
 
+<summary>Sub-Brachs</summary>
+
 ```
        |
        +---Fundamentals
