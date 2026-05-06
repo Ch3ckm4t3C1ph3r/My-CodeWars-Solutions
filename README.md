@@ -39,10 +39,3 @@ Where <code><PL_abbreviation></code> (PL means Programming_Language) is the file
 |  Solidity          |          Java         |
 |                    |       PowerShell      |
 |                    |      Shell (BASH)     |
-
-```tcc
-int main(void)
-{
-       return 0;
-}
-```
