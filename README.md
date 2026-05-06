@@ -3,16 +3,17 @@
 In this repository you will find 3 sub-branches below the main default branch for divide the level of the Code Wars challenge. In this form:
 
 ```
-main---+```
-<details>
+main---+
 ```
+<details>
+       ```
        |
        +---Fundamentals
        |
        +---Rank Up
        |
        +---Practice and Repeat
-```
+       ```
 </details>
 
 
