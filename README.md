@@ -39,11 +39,3 @@ Where <code><PL_abbreviation></code> (PL means Programming_Language) is the file
 |  Solidity          |          Java         |
 |                    |       PowerShell      |
 |                    |      Shell (BASH)     |
-
-```asm
-
-_start:
-       mov ax, 0x66
-       out al, ax
-
-```
